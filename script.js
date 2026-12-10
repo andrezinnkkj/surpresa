@@ -4,7 +4,6 @@ const iconeTocar = document.getElementById("iconeTocar");
 const iconePausar = document.getElementById("iconePausar");
 const controleVolume = document.getElementById("volumeControl");
 
-
 carregarVolume();
 function carregarVolume() {
     musica.volume = Number(localStorage.getItem("volume"))||0.5;
@@ -35,3 +34,4 @@ function atualizarIcones() {
 
 musica.addEventListener("play", atualizarIcones);
 musica.addEventListener("pause", atualizarIcones);
+

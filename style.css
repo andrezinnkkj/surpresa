@@ -4,6 +4,9 @@
     box-sizing: border-box;
 }
 
+:root{
+    --cor-tema: darkviolet;
+}
 html{
     font-family: 'Playfair Display';
 }
@@ -13,6 +16,19 @@ body {
     height: 100dvh;
     display: flex;
         flex-direction: column;
+}
+
+header{
+    display: flex;
+    align-items: center;
+}
+
+header h1{
+margin: 10px;
+}
+
+header span {
+    font-style: italic;
 }
 
 main {
@@ -93,4 +109,11 @@ margin-left: 10px;
 
 .controle-musica input[type="range"] {
     accent-color: gold;
+}
+
+header button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: darkviolet;
 }

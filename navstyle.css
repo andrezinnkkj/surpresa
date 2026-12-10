@@ -1,0 +1,139 @@
+header{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 95%;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.carta{
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carta:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+
+.corConfig{
+width: min(90vw,400px);
+padding: 2rem;
+border: 1px solid rgb(200, 200, 200);
+text-align: center;
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.corConfig::backdrop{
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+}
+
+#corConfig h2{
+    grid-column: 1 / -1;
+    margin-bottom: 1rem;
+}
+
+.textoSubmit {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-self: center;
+    align-self: center;
+    margin: 10px;
+    gap: 10px;
+    font-size: 1.2rem;
+    align-items: center;
+}
+
+#continuarBtn{
+    grid-column: 1 / -1;
+    justify-self: center;
+    align-self: center;
+}
+
+span{
+    font-style: italic;
+    font-weight: 700;
+}
+
+#corFavorita{
+    justify-self: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid rgb(200, 200, 200);
+    padding: 2px;
+    background-color: rgb(245, 245, 245);
+}
+
+#corFavorita::-webkit-color-swatch{
+    border-radius: 8px;
+}
+
+#continuarBtn{
+    color: gold;
+    font-family: 'Playfair Display';
+    font-weight: 800;
+    font-size: 1.2rem;
+    background-color: var(--cor-tema);
+    border: 1px solid rgb(200, 200, 200);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#continuarBtn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.controle-musica{
+    background-color: var(--cor-tema);
+}
+
+.cartaExpandida{
+    width: min(90vw, 400px);
+        padding: 2rem;
+        border: 1px solid rgb(200, 200, 200);
+        text-align: center;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cartaExpandida::backdrop{
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+}
+
+#fecharCartaBtn{
+position: absolute;
+right: 10px;
+top: 10px;
+Background-color: transparent;
+border: none; 
+cursor: pointer;
+}
