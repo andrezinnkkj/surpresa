@@ -15,6 +15,7 @@ main{
 }
 
 .carta{
+    color: var(--cor-tema);
     background-color: #f0f0f0;
     border: 1px solid #ccc;
     padding: 10px;
@@ -112,6 +113,7 @@ span{
 }
 
 .cartaExpandida{
+    color: var(--cor-tema);
     width: min(90vw, 400px);
         padding: 2rem;
         border: 1px solid rgb(200, 200, 200);
