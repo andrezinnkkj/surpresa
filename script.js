@@ -4,11 +4,15 @@ const iconeTocar = document.getElementById("iconeTocar");
 const iconePausar = document.getElementById("iconePausar");
 const controleVolume = document.getElementById("volumeControl");
 
-carregarVolume();
 function carregarVolume() {
-    musica.volume = Number(localStorage.getItem("volume"))||0.5;
+    const volumeSalvo = localStorage.getItem("volume");
+    const volume = volumeSalvo === null ? 0.5 : Number(volumeSalvo);
+    musica.volume = Number.isFinite(volume) ? Math.min(1, Math.max(0, volume)) : 0.5;
     controleVolume.value = musica.volume;
-};
+}
+
+carregarVolume();
+
 controleVolume.addEventListener("input", function() {
     musica.volume = Number(controleVolume.value);
 });
