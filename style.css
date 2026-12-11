@@ -125,6 +125,23 @@ header button {
     color: darkviolet;
 }
 
+.btn {
+    color: gold;
+    font-family: 'Playfair Display';
+    font-weight: 800;
+    font-size: 1.2rem;
+    background-color: var(--cor-tema);
+    border: 1px solid rgb(200, 200, 200);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
 
 @media (max-width: 1000px){
     .textoBtn{

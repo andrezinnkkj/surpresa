@@ -1,3 +1,9 @@
+const corTemaSalva = localStorage.getItem("corTema");
+
+if (corTemaSalva) {
+    document.documentElement.style.setProperty("--cor-tema", corTemaSalva);
+}
+
 const musica = document.getElementById("musica");
 const botao = document.getElementById("playPauseBtn");
 const iconeTocar = document.getElementById("iconeTocar");

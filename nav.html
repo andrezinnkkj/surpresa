@@ -15,11 +15,22 @@
 <body>
     <svg aria-hidden="true" style="display: none;">
         <symbol id="desenho-envelope" viewBox="0 0 300 180">
-            <path d="M0 0 L150 95 L300 0" fill="none" stroke="black" stroke-width="5" />
+            <rect x="3" y="3" width="294" height="174" rx="10" fill="#f0f0f0" stroke="black" stroke-width="5" />
+            <path d="M3 13 L150 95 L297 13" fill="none" stroke="black" stroke-width="5" />
             <circle cx="150" cy="90" r="36" fill="var(--cor-tema)" />
             <path
                 d="M150 109 C145 104 132 95 132 86 C132 79 141 76 147 81 C148 82 149 83 150 85 C151 83 152 82 153 81 C159 76 168 79 168 86 C168 95 155 104 150 109 Z"
+                fill="#fff4d6" id="coracao" />
+        </symbol>
+        <symbol id="desenho-envelope-dialogo" viewBox="0 0 300 180">
+            <rect x="3" y="3" width="294" height="174" rx="10" fill="#f0f0f0" stroke="black" stroke-width="5" />
+            <path d="M3 13 L150 95 L297 13" fill="none" stroke="black" stroke-width="5" />
+            <g id="selo-dialogo">
+                <circle cx="150" cy="90" r="36" fill="var(--cor-tema)" />
+            <path
+                d="M150 109 C145 104 132 95 132 86 C132 79 141 76 147 81 C148 82 149 83 150 85 C151 83 152 82 153 81 C159 76 168 79 168 86 C168 95 155 104 150 109 Z"
                 fill="#fff4d6" />
+            </g>
         </symbol>
     </svg>
 <header>
@@ -27,7 +38,7 @@
 </header>
     <main>
         <section class="cartas">
-            <div class="carta" id="">
+            <div class="carta" id="começo">
                 <svg class="envelope-art" viewBox="0 0 300 180" aria-hidden="true">
                     <use href="#desenho-envelope"></use>
                 </svg>
@@ -125,20 +136,29 @@
             <h2 id="corConfig">Antes de continuar, escolha um tom da sua cor <span>favorita</span></h2>
             <div class="textoSubmit">
                 <label for="corFavorita"><span>Sua cor favorita:</span></label>
-                <input type="color" id="corFavorita" name="corFavorita" value="darkviolet">
+                <input type="color" id="corFavorita" name="corFavorita" value="#9400d3">
                 <button type="submit" id="continuarBtn">Continuar</button>
             </div>
         </form>
     </dialog>
     <dialog class="cartaExpandida" id="cartaExpandida">
-<h1></h1>
-<form method="dialog">
-    <button type="submit" id="fecharCartaBtn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon">
-        <path d="M18 6 6 18" />
-        <path d="m6 6 12 12" />
-    </svg></button>
-</form>
+        <svg class="envelope-art" viewBox="0 0 300 180" aria-hidden="true">
+            <use href="#desenho-envelope-dialogo"></use>
+        </svg>
+        <h1></h1>
+        <section class="minigameHREF">
+            <p id="promptMG">Insira "Eu te amo" em Mandarim (chinês) para continuar:</p>
+            <input type="text" id="resposta">
+            <span id="erromsg"></span>
+            <a href="carta1.html" class="btn" id="submit">Continuar</a>
+        </section>
+        <form method="dialog">
+            <button type="submit" id="fecharCartaBtn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+            </svg></button>
+        </form>
     </dialog>
 <script src="script.js"></script>
 <script src="navscript.js"></script>

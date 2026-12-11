@@ -22,7 +22,6 @@ header{
     align-items: flex-end;
     color: var(--cor-tema);
     background-color: #f0f0f0;
-    border: 5px solid #000000;
     padding: 10px; 
     border-radius: 10px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -111,7 +110,7 @@ span{
     background-color: var(--cor-tema);
     border: 1px solid rgb(200, 200, 200);
     padding: 10px 20px;
-    border-radius: 5px;
+    border-radius: 10px;
     cursor: pointer;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -132,16 +131,43 @@ span{
 
 .cartaExpandida{
     color: var(--cor-tema);
-    width: min(90vw, 400px);
-        padding: 2rem;
-        border: 1px solid rgb(200, 200, 200);
-        text-align: center;
-        position: fixed;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        border-radius: 10px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 95%;
+    max-height: 90dvh;
+    overflow-y: auto;
+    padding: 14rem 2rem 2rem;
+    border: 1px solid rgb(200, 200, 200);
+    text-align: center;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cartaExpandida .envelope-art{
+    inset: auto;
+    top: 2rem;
+    left: 50%;
+    width: min(300px, calc(95vw - 5rem));
+    height: auto;
+    transform: translateX(-50%);
+    position: absolute;
+}
+
+.cartaExpandida > h1,
+.minigameHREF{
+    position: relative;
+    z-index: 1;
+}
+
+#selo-dialogo{
+    filter: blur(1px) brightness(0.5);
+    transition: all 0.7s ease;
+}
+
+#selo-dialogo.desbloqueado{
+    filter: none;
 }
 
 .cartaExpandida::backdrop{
@@ -160,8 +186,9 @@ span{
 
 #fecharCartaBtn{
 position: absolute;
-right: 10px;
 top: 10px;
+right: 10px;
+z-index: 2;
 Background-color: transparent;
 border: none; 
 cursor: pointer;
@@ -174,6 +201,27 @@ cursor: pointer;
     height: 100%;
     z-index: 0;
     pointer-events: none;
+}
+
+.minigameHREF{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.minigameHREF input{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.minigameHREF a{
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+#erromsg{
+    color: red;
+    font-style: normal;
 }
 
 @media (max-width: 768px){
